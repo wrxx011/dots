@@ -1,8 +1,14 @@
 hl.monitor({
   output = "DP-2",
+  disabled = false,
   mode = "1920x1080@165",
   position = "0x0",
   scale = 1,
+  vrr = 3,
+  bitdepth = 8,
+  icc = "/home/fnowak/.config/hypr/PL2770H.icm",
+  cm = "srgb"
+  --transform = 1,
 })
 
 hl.env("XCURSOR_SIZE", "24")
@@ -10,10 +16,10 @@ hl.env("HYPRCURSOR_SIZE", "24")
 
 hl.config({
     general = {
-        gaps_in  = 4,
-        gaps_out = 8,
+        gaps_in  = 2,
+        gaps_out = 4,
 
-        border_size = 1,
+        border_size = 2,
 
         col = {
             active_border   = { colors = {"rgb(ff8d00)", "rgb(d69d00)"}, angle = 45 },
@@ -36,7 +42,7 @@ hl.config({
         inactive_opacity = 1.0,
 
         shadow = {
-            enabled      = true,
+            enabled      = false,
             range        = 15,
             render_power = 3,
             color        = 0xee1a1a1a,
@@ -51,7 +57,7 @@ hl.config({
     },
 
     animations = {
-        enabled = true,
+        enabled = false,
     },
 })
 
@@ -87,3 +93,4 @@ require("autostart")
 require("input")
 require("misc")
 require("workspaces")
+require("env")
