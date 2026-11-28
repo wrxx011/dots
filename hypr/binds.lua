@@ -1,5 +1,5 @@
 local mainMod = "SUPER"
-local terminal = "kitty"
+local terminal = "alacritty"
 local launcher = "rofi -show drun"
 
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
